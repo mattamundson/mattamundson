@@ -1,25 +1,11 @@
-### Hi, I'm Matt.
+# Matt Amundson
 
-I build production systems where the orchestration *is* the product — multi-agent LLM pipelines, domain-expert Claude Code plugins, and autonomous trading infrastructure. Most of my recent work has been turning tribal knowledge into inspectable, eval-scored, agent-addressable assets.
+I’m Matt, a data engineer looking for Senior Data Engineer and Fabric Data Engineer roles. My work spans Azure Databricks, Microsoft Fabric, SQL and PySpark. I’m especially interested in how to tell when a pipeline ran successfully but produced incomplete data.
 
-**Current focus** — autonomous futures trading system (paper-validated on MCL, MNQ, MES) with a 7-layer regime classifier, Kelly-sized position management, and a full Sonnet-executor / Opus-grader evaluation harness.
+## Featured project
 
-Currently exploring Solutions Architect roles where the architecture decisions are driven by domain reality, not vendor catalogs.
+Start with [Fabric gateway monitoring](https://github.com/mattamundson/pbi-gateway-monitoring). Its local demo turns synthetic tenant data into four reporting outputs. You can inspect the transformation, see what passed in CI and read which behaviors still need live validation. [Five-minute demo](https://github.com/mattamundson/pbi-gateway-monitoring/blob/af7318cf60c7c889a13f5bf9e363f87187415227/starter/tests/test_tenant_extract.py) · [Test results](https://github.com/mattamundson/pbi-gateway-monitoring/actions/runs/29812225920) · [Tenant findings](https://github.com/mattamundson/pbi-gateway-monitoring/blob/af7318cf60c7c889a13f5bf9e363f87187415227/LIVE-TENANT-FINDINGS.md)
 
-### Featured public work
+## Contact
 
-| Repo | What it is | Live |
-|---|---|---|
-| [**ralph-orchestrator**](https://github.com/mattamundson/ralph-orchestrator) | Reusable primitives for multi-agent LLM systems — circuit breakers, token tracking, session memory, health metrics, and a drop-in FastAPI router. Extracted from a working production deployment. 50/50 tests, CI green on Python 3.10/3.11/3.12. | [pages](https://mattamundson.github.io/ralph-orchestrator/) |
-| [**dp600-stark-v2**](https://github.com/mattamundson/dp600-stark-v2) | DP-600 Microsoft Fabric Analytics Engineer exam prep — offline-first PWA with 1,287 questions, 302 SM-2-lite flashcards, 60 scenario chains. 258 tests pass. | [live](https://mattamundson.github.io/dp600-stark-v2/) |
-
-### What I care about
-
-- **Eval-driven development** — every skill, every model call, every strategy has a failing test first.
-- **Progressive disclosure** — skills load only when relevant; references load only when deep-linked. Context is the scarcest resource in an agent system.
-- **Safety rails inside the artifact, not around it** — if a skill can move money or data, its first section says so. Preview, diff, confirm.
-- **Extraction over invention** — the best libraries are the ones carved out of working code, not designed in the abstract.
-
-### How to reach me
-
-GitHub issues on any of my repos; LinkedIn; [mattamundson@greenfieldmetalsales.com](mailto:mattamundson@greenfieldmetalsales.com).
+For Senior Data Engineer and Fabric opportunities, reach me on [LinkedIn](https://www.linkedin.com/in/mmamundson/).
