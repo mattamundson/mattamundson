@@ -1,12 +1,14 @@
 # Matt Amundson
 
-I’m Matt, a data engineer looking for Senior Data Engineer and Fabric Data Engineer roles. My work spans Azure Databricks, Microsoft Fabric, SQL and PySpark. I’m especially interested in how to tell when a pipeline ran successfully but produced incomplete data.
+I build data pipelines with Azure Databricks, Microsoft Fabric, SQL and PySpark. Even when a job succeeds, I want to know whether we can account for every source record.
 
-## Featured project
+## Featured project · [Power BI gateway monitoring](https://github.com/mattamundson/pbi-gateway-monitoring)
 
-Start with [Fabric gateway monitoring](https://github.com/mattamundson/pbi-gateway-monitoring). Its five-minute demo turns synthetic tenant data into four reporting outputs. The engineering tests show how I check a five-minute error rate, handle changing CSV headers, and preserve gateway version history when a load is replayed.
+A refresh fails. Two queries share a request ID, the refresh log contains a duplicate, and the closest Windows event came from the wrong host. [Trace the failure](https://github.com/mattamundson/pbi-gateway-monitoring/blob/b48273d1dbf1e6b45d48268eb34a93afcac9c19f/README.md#trace-a-failure) to see how the PySpark pipeline keeps the two executions separate and finds the relevant event.
 
-[Five-minute demo](https://github.com/mattamundson/pbi-gateway-monitoring/blob/7eb9f6a486f3641397a647ccc895d67421ca0e2d/README.md) · [Spark regression tests](https://github.com/mattamundson/pbi-gateway-monitoring/blob/7eb9f6a486f3641397a647ccc895d67421ca0e2d/starter/tests/test_medallion_spark.py) · [Tenant findings](https://github.com/mattamundson/pbi-gateway-monitoring/blob/7eb9f6a486f3641397a647ccc895d67421ca0e2d/LIVE-TENANT-FINDINGS.md)
+- [Run the five-minute demo](https://github.com/mattamundson/pbi-gateway-monitoring/blob/b48273d1dbf1e6b45d48268eb34a93afcac9c19f/README.md#run-locally) with Python and synthetic data. No Fabric account is needed.
+- [Read the regression tests](https://github.com/mattamundson/pbi-gateway-monitoring/blob/b48273d1dbf1e6b45d48268eb34a93afcac9c19f/starter/tests/test_gateway_regressions.py) for late records, missing query outcomes and historical replay in Delta Lake.
+- [Inspect a passing build](https://github.com/mattamundson/pbi-gateway-monitoring/actions/runs/52661349426) or review the [remaining pilot checks](https://github.com/mattamundson/pbi-gateway-monitoring/blob/b48273d1dbf1e6b45d48268eb34a93afcac9c19f/VALIDATED.md).
 
 ## Contact
 
